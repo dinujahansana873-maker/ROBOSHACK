@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RoboShack.lk | Robotics & Electronics</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= TOP HEADER ================= -->
+
+<header class="header">
+
+    <div class="header-main">
+
+        <!-- LOGO -->
+        <a href="index.html" class="logo">
+            <span class="robo">ROBO</span><span class="shack">SHACK</span><span class="lk">.LK</span>
+        </a>
+
+        <!-- SEARCH -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for products..."
+            >
+
+            <button id="searchBtn">
+                🔍
+            </button>
+
+        </div>
+
+        <!-- HEADER ACTIONS -->
+        <div class="header-actions">
+
+            <a href="account.php" class="header-link">
+                <span class="icon">👤</span>
+                <span>Account</span>
+            </a>
+
+            <a href="cart.php" class="header-link cart-link">
+                <span class="icon">🛒</span>
+                <span>Cart</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </a>
+
+            <button
+                class="dark-mode-btn"
+                id="themeToggle"
+            >
+                🌙 <span id="themeText">Dark</span>
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="navigation">
+
+        <div class="nav-container">
+
+            <button
+                class="mobile-menu-btn"
+                id="mobileMenuBtn"
+            >
+                ☰
+            </button>
+
+            <div
+                class="nav-links"
+                id="navLinks"
+            >
+
+                <a href="index.html" class="active">
+                    Home
+                </a>
+
+                <a href="shop.php">
+                    Shop
+                </a>
+
+                <a href="faq.php">
+                    FAQ
+                </a>
+
+                <a href="contact.php">
+                    Contact
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero-section">
+
+    <div class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-small">
+                ROBOTICS • ELECTRONICS • INNOVATION
+            </span>
+
+            <h1>
+                Build.
+                Create.
+                <span>Innovate.</span>
+            </h1>
+
+            <p>
+                Everything you need for robotics, Arduino,
+                automation and electronics projects —
+                in one modern online store.
+            </p>
+
+            <a href="shop.php" class="hero-btn">
+                Explore Products →
+            </a>
+
+        </div>
+
+
+        <!-- HERO ROBOT GRAPHIC -->
+
+        <div class="hero-image">
+
+            <div class="robot-card">
+
+                <div class="robot">
+
+                    <div class="antenna"></div>
+
+                    <div class="robot-head">
+
+                        <div class="robot-eye"></div>
+                        <div class="robot-eye"></div>
+
+                        <div class="robot-mouth"></div>
+
+                    </div>
+
+                    <div class="robot-arm left-arm"></div>
+                    <div class="robot-arm right-arm"></div>
+
+                </div>
+
+                <div class="robot-text">
+                    ROBOTICS • ELECTRONICS • INNOVATION
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURED PRODUCTS ================= -->
+
+<section class="products-section">
+
+    <div class="section-header">
+
+        <h2>
+            Featured Products
+        </h2>
+
+        <a href="shop.php">
+            View all →
+        </a>
+
+    </div>
+
+
+    <div
+        class="product-grid"
+        id="productGrid"
+    >
+
+        <!-- PRODUCT 1 -->
+
+        <article
+            class="product-card"
+            data-name="HC-SR04 Ultrasonic Sensor"
+        >
+
+            <img src="image/img1.png" class="img1">
+
+            <div class="product-info">
+
+                <h3>
+                    HC-SR04 Ultrasonic Sensor
+                </h3>
+
+                <p class="product-description">
+                    Distance measuring ultrasonic sensor module.
+                </p>
+
+                <div class="price">
+
+                    <strong>
+                        Rs. 450.00
+                    </strong>
+
+                    <del>
+                        Rs. 500.00
+                    </del>
+
+                </div>
+
+                <button
+                    class="product-btn"
+                    data-product="HC-SR04 Ultrasonic Sensor"
+                >
+                    View Product
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 2 -->
+
+        <article
+            class="product-card"
+            data-name="Arduino UNO R3"
+        >
+
+            <img src="image/img2.png" class="img1">
+
+
+            <div class="product-info">
+
+                <h3>
+                    Arduino UNO R3
+                </h3>
+
+                <p class="product-description">
+                    Popular microcontroller board for electronics
+                    and automation projects.
+                </p>
+
+                <div class="price">
+
+                    <strong>
+                        Rs. 2,500.00
+                    </strong>
+
+                    <del>
+                        Rs. 2,800.00
+                    </del>
+
+                </div>
+
+                <button
+                    class="product-btn"
+                    data-product="Arduino UNO R3"
+                >
+                    View Product
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 3 -->
+
+        <article
+            class="product-card"
+            data-name="TowerPro MG995 Servo Motor"
+        >
+
+            <img src="image/img3.jpg" class="img1">
+
+
+            <div class="product-info">
+
+                <h3>
+                    TowerPro MG995 Servo Motor
+                </h3>
+
+                <p class="product-description">
+                    High torque metal gear servo motor.
+                </p>
+
+                <div class="price">
+
+                    <strong>
+                        Rs. 1,490.00
+                    </strong>
+
+                    <del>
+                        Rs. 1,600.00
+                    </del>
+
+                </div>
+
+                <button
+                    class="product-btn"
+                    data-product="TowerPro MG995 Servo Motor"
+                >
+                    View Product
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 4 -->
+
+        <article
+            class="product-card"
+            data-name="CNC Shield V3"
+        >
+
+            <img src="image/img1.png" class="img1">
+
+
+            <div class="product-info">
+
+                <h3>
+                    CNC Shield V3
+                </h3>
+
+                <p class="product-description">
+                    Arduino CNC expansion board for 3D printers.
+                </p>
+
+                <div class="price">
+
+                    <strong>
+                        Rs. 520.00
+                    </strong>
+
+                    <del>
+                        Rs. 590.00
+                    </del>
+
+                </div>
+
+                <button
+                    class="product-btn"
+                    data-product="CNC Shield V3"
+                >
+                    View Product
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 5 -->
+
+        <article
+            class="product-card"
+            data-name="DC DC Buck Converter"
+        >
+
+            <img src="image/img1.png" class="img1">
+
+
+            <div class="product-info">
+
+                <h3>
+                    DC-DC Buck Converter
+                </h3>
+
+                <p class="product-description">
+                    Adjustable DC voltage converter module.
+                </p>
+
+                <div class="price">
+
+                    <strong>
+                        Rs. 450.00
+                    </strong>
+
+                    <del>
+                        Rs. 500.00
+                    </del>
+
+                </div>
+
+                <button
+                    class="product-btn"
+                    data-product="DC DC Buck Converter"
+                >
+                    View Product
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 6 -->
+
+        <article
+            class="product-card"
+            data-name="Raspberry Pi 4"
+        >
+
+            <img src="image/img1.png" class="img1">
+
+            <div class="product-info">
+
+                <h3>
+                    Raspberry Pi 4
+                </h3>
+
+                <p class="product-description">
+                    Powerful single board computer for projects.
+                </p>
+
+                <div class="price">
+
+                    <strong>
+                        Rs. 18,500.00
+                    </strong>
+
+                    <del>
+                        Rs. 20,000.00
+                    </del>
+
+                </div>
+
+                <button
+                    class="product-btn"
+                    data-product="Raspberry Pi 4"
+                >
+                    View Product
+                </button>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WHY ROBOSHACK ================= -->
+
+<section class="info-section">
+
+    <div class="info-card">
+
+        <h2>
+            Why RoboShack?
+        </h2>
+
+        <p>
+            Verified components, clear pricing, live stock
+            and order tracking from your account.
+        </p>
+
+    </div>
+
+
+    <div class="info-card">
+
+        <h2>
+            Need help?
+        </h2>
+
+        <p>
+            Contact us 24/7 at
+            <strong>+94 773 233 266</strong>
+            or
+            <strong>contact@roboshack.lk</strong>.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+
+            <h2>
+                ROBO<span>SHACK.LK</span>
+            </h2>
+
+            <p>
+                Robotics, Arduino, sensors and electronic
+                components for makers and students in Sri Lanka.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Explore
+            </h3>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="shop.php">
+                Shop
+            </a>
+
+            <a href="account.php">
+                My Account
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Support
+            </h3>
+
+            <a href="faq.php">
+                FAQ
+            </a>
+
+            <a href="contact.php">
+                Contact
+            </a>
+
+            <a href="mailto:contact@roboshack.lk">
+                contact@roboshack.lk
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 RoboShack.lk.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
