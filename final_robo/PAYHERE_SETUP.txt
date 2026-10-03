@@ -1,0 +1,23 @@
+ROBOSHACK.LK - PAYHERE + XAMPP SETUP
+
+Merchant ID: 1238385
+Sandbox: ON
+
+1. Import database/roboshack.sql in phpMyAdmin.
+2. Put this folder inside C:\xampp\htdocs\RoboShack_Advanced
+3. Start Apache + MySQL in XAMPP.
+4. Open http://localhost/RoboShack_Advanced/
+5. Start ngrok from a CMD window:
+      ngrok http 80
+6. Open RoboShack using the HTTPS ngrok URL, for example:
+      https://YOUR-NGROK-URL.ngrok-free.app/RoboShack_Advanced/
+7. PayHere notify_url is generated from the public host automatically:
+      /backend/payhere/notify.php
+8. The Merchant Secret must belong to the PayHere domain/app you approved.
+9. Test: Shop -> Cart -> Checkout -> PayHere Online Payment.
+10. PayHere verifies the server callback before the order becomes Processing/Paid.
+
+Security:
+- Keep backend/config/payhere.php private.
+- Do not put the Merchant Secret in JavaScript or publish it to GitHub.
+- Because the secret was shared in chat, rotate it in PayHere before using a live account.

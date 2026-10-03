@@ -1,0 +1,1 @@
+<?php session_start();require_once '../helpers/auth.php';verify_csrf();foreach(($_POST['qty']??[]) as $id=>$qty){$id=(int)$id;$qty=(int)$qty;if($qty<=0)unset($_SESSION['cart'][$id]);else $_SESSION['cart'][$id]=$qty;}flash('success','Cart updated.');header('Location: ../../cart.php');exit;
